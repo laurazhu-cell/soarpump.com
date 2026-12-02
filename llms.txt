@@ -42,6 +42,7 @@ Flow rate; head or pressure; suction condition; voltage; phase; frequency; drive
 Do not infer UL, FM, NFPA or local authority approval from a generic product page. Approval, performance, warranty, availability and delivery are model- and project-specific. Product selection content is a starting point, not a certificate or installation approval.
 
 ## Useful pages
+- Electric XBD / diesel XBC fire-pump evidence check (family-level; no local approval asserted): https://soarpump.com/fire-pump-evidence-check.html
 - Product catalog: https://soarpump.com/product-catalog.html
 - Certifications and evidence register: https://soarpump.com/certifications.html
 - Technical buying guide: https://soarpump.com/fire-pump-package.html
